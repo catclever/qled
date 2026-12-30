@@ -1,0 +1,20 @@
+# Swift & Build Artifacts
+.build/
+.swiftpm/
+build/
+dist/
+*.dmg
+*.zip
+
+# Node / WebEditor
+node_modules/
+
+# IDE & Editor Config
+.vscode/
+.idea/
+
+# macOS & Local Drafts / Backups
+.DS_Store
+.drafts/
+*.bak
+*.bak.*

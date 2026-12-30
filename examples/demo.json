@@ -1,0 +1,15 @@
+{
+  "app": "Qled",
+  "version": "0.1.0",
+  "window": {
+    "type": "NSPanel",
+    "nonactivating": true,
+    "canJoinAllSpaces": true,
+    "vibrancy": "hudWindow"
+  },
+  "editor": {
+    "engine": "CodeMirror 6",
+    "zeroFormatConversion": true,
+    "modes": ["markdown", "json"]
+  }
+}
